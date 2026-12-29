@@ -45,3 +45,4 @@ Thumbs.db
 src/environments/environment.ts
 src/app/firebase.ts
 src/app/firebase.ts
+src/environments/environment.ts
